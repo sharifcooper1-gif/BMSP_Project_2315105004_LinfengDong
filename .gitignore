@@ -1,0 +1,10 @@
+data/
+.venv/
+__pycache__/
+*.py[cod]
+results/predictions.csv.gz
+rerun/
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db
